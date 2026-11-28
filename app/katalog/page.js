@@ -8,7 +8,7 @@ export default async function Katalog() {
   return (<>
     <section className="wrap catalog-hero">
       <span className="catalog-eyebrow">TECHCARE CATALOG</span>
-      <h1>Perangkat streaming &amp; gaming, siap kirim dan siap pasang.</h1>
+      <h1><span>Perangkat streaming &amp; gaming,</span> <span>siap kirim dan siap pasang.</span></h1>
       <p>Pilih perangkat yang kamu butuhkan. Stok diperbarui langsung, dan kamu bisa memesan sekaligus jasa pemasangan lewat WhatsApp.</p>
       <div className="catalog-stats">
         <div><strong>{products.length}</strong><span>Produk</span></div>
