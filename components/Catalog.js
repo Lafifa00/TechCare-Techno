@@ -8,7 +8,12 @@ export default function Catalog({ products }) {
   const list = products.filter((p) => (c === "Semua" || p.kategori === c) && p.nama.toLowerCase().includes(q.trim().toLowerCase()));
   return (<>
     <div className="catalog-toolbar">
-      <input className="catalog-search" type="search" placeholder="Cari produk, misalnya mic atau headset" value={q} onChange={(e) => setQ(e.target.value)} aria-label="Cari produk" />
+      <div className="catalog-search-wrap">
+        <input className="catalog-search" type="search" placeholder="Cari produk, misalnya mic atau headset" value={q} onChange={(e) => setQ(e.target.value)} aria-label="Cari produk" />
+        <span className="catalog-search-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><circle cx="11" cy="11" r="7" /><path d="m21 21-4.3-4.3" /></svg>
+        </span>
+      </div>
       <div className="chips">{cats.map((x) => <button key={x} className="chip" aria-pressed={x === c} onClick={() => setC(x)}>{x}</button>)}</div>
     </div>
     <p className="catalog-count">{list.length} produk ditemukan</p>

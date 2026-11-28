@@ -273,3 +273,154 @@ body{overflow-x:clip}
 [data-theme=light] .vr.sel{background:#ECD4EA;border-color:#693B69;box-shadow:0 0 0 2px #693B69,0 10px 24px rgba(81,31,82,.16)}
 [data-theme=light] .vr.sel :is(b,span){color:#511F52}
 [data-theme=light] .vr input{accent-color:#511F52}
+
+/* =====================================================================
+   REVISI TAHAP 3
+   ===================================================================== */
+:root{--sc1:#8B5CF6;--sc2:#A78BFA;--sc3:#C4B5FD;--sc4:#7C3AED}
+[data-theme=light]{--sc1:#511F52;--sc2:#693B69;--sc3:#8A5D8A;--sc4:#A987A8}
+
+/* ---- 1. Our Achievement ---- */
+.stats-dashboard{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(520px 260px at 100% 0%,rgba(139,92,246,.28),transparent 65%),
+    radial-gradient(420px 240px at 0% 100%,rgba(196,181,253,.12),transparent 70%),
+    rgba(35,20,58,.70);
+}
+[data-theme=light] .stats-dashboard{
+  background:
+    radial-gradient(520px 280px at 100% 0%,rgba(169,135,168,.60),transparent 65%),
+    radial-gradient(440px 260px at 0% 100%,rgba(236,212,234,.20),transparent 70%),
+    linear-gradient(135deg,#511F52 0%,#693B69 60%,#7A4C7A 100%);
+}
+.stats-dashboard-header p{font-size:14.5px}
+[data-theme=light] .stats-dashboard-header :is(span,small){color:#ECD4EA;letter-spacing:.14em}
+.stats-dashboard .analytics-card{backdrop-filter:blur(6px);border-top:2px solid rgba(236,212,234,.55)}
+.stats-dashboard .analytics-icon{display:grid;place-items:center;width:36px;height:36px;border-radius:12px;background:rgba(236,212,234,.16);font-size:17px}
+[data-theme=light] .stats-dashboard .analytics-value{font-size:36px;text-shadow:0 2px 14px rgba(0,0,0,.25)}
+[data-theme=light] .stats-dashboard .analytics-card{background:rgba(255,255,255,.11)}
+[data-theme=light] .stats-dashboard .analytics-card:hover{background:rgba(255,255,255,.18);transform:translateY(-6px)}
+
+/* ---- 3. Kotak pencarian ---- */
+.catalog-search-wrap{position:relative;width:100%}
+.catalog-search{max-width:none;padding:15px 62px 15px 20px;font-size:15.5px;border-radius:16px}
+.catalog-search-icon{position:absolute;right:8px;top:50%;transform:translateY(-50%);display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,var(--pu),var(--pu2));color:#fff;pointer-events:none}
+[data-theme=light] .catalog-search{border:1.5px solid #DDBFD9;box-shadow:0 8px 22px rgba(81,31,82,.07)}
+.catalog-search::-webkit-search-cancel-button{margin-right:6px}
+
+/* ---- 4. Kartu produk: lebih hidup saat belum disentuh ---- */
+.product-card{position:relative;border:1.5px solid color-mix(in srgb,var(--pu) 38%,transparent);border-radius:22px;box-shadow:0 12px 30px rgba(0,0,0,.16)}
+[data-theme=light] .product-card{border:1.5px solid #DDBFD9;box-shadow:0 12px 30px rgba(81,31,82,.10)}
+.product-card::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;z-index:3;background:linear-gradient(90deg,var(--pu),var(--pu2),var(--pu))}
+.product-image::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 58%,rgba(81,31,82,.40));pointer-events:none}
+.product-stock{border-radius:999px;padding:6px 12px 6px 22px;font-size:10.5px}
+.product-stock::before{content:"";position:absolute;left:10px;top:50%;width:7px;height:7px;margin-top:-3.5px;border-radius:50%;background:currentColor}
+.product-category{align-self:flex-start;padding:4px 12px;border-radius:999px;background:var(--tint-lilac);color:var(--pl);font:700 10.5px Inter,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+[data-theme=light] .product-category{color:#511F52}
+.product-info h3{font-family:'Space Grotesk',Inter,sans-serif}
+.product-price strong{font:800 21px 'Space Grotesk',Inter,sans-serif}
+.product-card-footer{font-weight:700}
+[data-theme=light] .product-card-footer{border-top:1px dashed #DDBFD9}
+.product-arrow{background:var(--tint-lilac);color:var(--pl)}
+.product-card:hover .product-arrow{background:var(--pu);color:#fff}
+
+/* ---- 7. Tombol kembali (lingkaran + panah) ---- */
+.back-btn{display:inline-grid;place-items:center;width:46px;height:46px;margin-bottom:14px;border-radius:50%;border:1.5px solid var(--line);background:var(--card);color:var(--pu);transition:transform .25s,border-color .25s,box-shadow .25s,background .25s,color .25s}
+[data-theme=light] .back-btn{color:#693B69;border-color:#DDBFD9;background:#fff;box-shadow:0 6px 16px rgba(81,31,82,.10)}
+.back-btn svg{transition:transform .25s}
+.back-btn:hover,.back-btn:focus-visible{transform:translateX(-3px);border-color:var(--pu);background:var(--pu);color:#fff;box-shadow:0 0 0 4px color-mix(in srgb,var(--pu) 22%,transparent),0 10px 24px color-mix(in srgb,var(--pu) 40%,transparent)}
+.back-btn:hover svg{transform:translateX(-2px)}
+
+/* ---- 6. Fitur unggulan ---- */
+.feature-card{position:relative;overflow:hidden;padding:22px 22px 26px;border:1.5px solid var(--line);border-radius:20px;background:var(--card);transition:transform .3s,box-shadow .3s,border-color .3s}
+[data-theme=light] .feature-card{border-color:#DDBFD9;box-shadow:0 10px 26px rgba(81,31,82,.08)}
+.feature-card::after{content:"";position:absolute;left:0;bottom:0;height:4px;width:0;background:linear-gradient(90deg,var(--pu),var(--pu2));transition:width .45s ease}
+.feature-card:hover{transform:translateY(-8px);border-color:var(--pu);box-shadow:0 0 0 1px var(--pu),0 18px 40px color-mix(in srgb,var(--pu) 28%,transparent)}
+.feature-card:hover::after{width:100%}
+.feature-num{display:grid;place-items:center;width:44px;height:44px;margin-bottom:14px;border-radius:14px;background:var(--tint-lilac);color:var(--pl);font:800 14px 'Space Grotesk',sans-serif;transition:transform .35s,background .3s,color .3s}
+[data-theme=light] .feature-num{color:#511F52}
+.feature-card:hover .feature-num{transform:rotate(-10deg) scale(1.14);background:var(--pu);color:#fff}
+.feature-card h3{margin:0 0 8px;color:var(--ink)}.feature-card p{margin:0}
+
+/* ---- 6. Spesifikasi berwarna ---- */
+.spec-card{padding:8px 0;overflow:hidden}
+.spec-row{display:grid;grid-template-columns:1fr 1.2fr;gap:12px;padding:13px 20px;border-left:5px solid var(--sc);font-size:14.5px;transition:background .25s,padding-left .25s}
+.spec-row:nth-child(4n+1){--sc:var(--sc1)}.spec-row:nth-child(4n+2){--sc:var(--sc2)}.spec-row:nth-child(4n+3){--sc:var(--sc3)}.spec-row:nth-child(4n+4){--sc:var(--sc4)}
+.spec-row:nth-child(even){background:color-mix(in srgb,var(--pu) 6%,transparent)}
+[data-theme=light] .spec-row:nth-child(even){background:#F6EAF5}
+.spec-row:hover{background:var(--tint-lilac);padding-left:28px}
+.spec-row b{color:var(--ink)}
+
+/* ---- 6. Pelengkap setup (animasi saat diklik) ---- */
+.paired-card{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;text-align:left;font:inherit;color:inherit;padding:16px 18px;border:1.5px solid var(--line);border-radius:18px;background:var(--card);cursor:pointer;transition:transform .25s,border-color .25s,box-shadow .25s,background .25s}
+[data-theme=light] .paired-card{border-color:#DDBFD9;box-shadow:0 8px 22px rgba(81,31,82,.07)}
+.paired-card:hover{transform:translateY(-4px);border-color:var(--pu);box-shadow:0 12px 28px color-mix(in srgb,var(--pu) 25%,transparent)}
+.paired-card:active{transform:scale(.97)}
+.paired-btn{flex:none;padding:8px 16px;border-radius:999px;border:1.5px solid var(--pu);color:var(--pl);font-weight:700;font-size:13px;transition:background .25s,color .25s}
+[data-theme=light] .paired-btn{color:#511F52}
+.paired-card.sel{background:var(--tint-lilac);border-color:var(--pu);box-shadow:0 0 0 2px var(--pu),0 12px 28px color-mix(in srgb,var(--pu) 30%,transparent);animation:pairedPop .45s ease}
+[data-theme=light] .paired-card.sel{background:#ECD4EA}
+.paired-card.sel .paired-btn{background:var(--pu);color:#fff}
+.paired-check{display:inline-block;animation:checkIn .4s cubic-bezier(.3,1.6,.5,1)}
+@keyframes pairedPop{0%{transform:scale(1)}40%{transform:scale(1.045)}100%{transform:scale(1)}}
+@keyframes checkIn{0%{transform:scale(0) rotate(-40deg)}100%{transform:scale(1) rotate(0)}}
+
+/* ---- 5. Ulasan ---- */
+.review-flag{margin-left:8px;font-size:11px;vertical-align:middle}
+.review-card{padding:20px;border:1.5px solid var(--line);border-radius:20px;background:var(--card);transition:transform .3s,box-shadow .3s,border-color .3s}
+[data-theme=light] .review-card{border-color:#DDBFD9;box-shadow:0 10px 26px rgba(81,31,82,.08)}
+.review-card:hover{transform:translateY(-5px);border-color:var(--pu)}
+.review-top{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.review-avatar{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--pu),var(--pu2));color:#fff;font:800 17px 'Space Grotesk',sans-serif}
+.review-stars{margin-left:auto;color:var(--amber);letter-spacing:2px;font-size:15px}
+.review-card p{margin:0}
+
+/* ---- 8. Layanan ---- */
+.installation-card{position:relative;overflow:hidden;border-width:1.5px;box-shadow:0 12px 30px rgba(0,0,0,.14)}
+[data-theme=light] .installation-card{box-shadow:0 12px 30px rgba(81,31,82,.10)}
+.installation-card::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,var(--pu),var(--pu2),var(--pu))}
+.installation-card::after{content:"";position:absolute;right:-70px;top:-70px;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle,var(--tint-lilac),transparent 70%);pointer-events:none}
+.installation-card:hover{transform:translateY(-6px)}
+.installation-icon{display:grid;place-items:center;width:56px;height:56px;border-radius:17px;background:linear-gradient(135deg,var(--pu),var(--pu2));color:#fff}
+[data-theme=light] .installation-icon{background:linear-gradient(135deg,#693B69,#8A5D8A);color:#fff;border:0}
+.installation-button.primary,.installation-button.secondary,
+[data-theme=light] .installation-button.primary,[data-theme=light] .installation-button.secondary{
+  background:linear-gradient(135deg,var(--pu),var(--pu2));color:#fff;border:0;
+}
+[data-theme=light] .installation-button.primary,[data-theme=light] .installation-button.secondary{background:linear-gradient(135deg,#693B69,#8A5D8A)}
+.installation-button.primary:hover,.installation-button.secondary:hover{filter:none;transform:translateY(-2px);box-shadow:0 0 0 3px color-mix(in srgb,var(--pu) 25%,transparent),0 10px 26px color-mix(in srgb,var(--pu) 42%,transparent)}
+.installation-button span{transition:transform .25s}.installation-button:hover span{transform:translateX(4px)}
+
+/* ---- 9. "Masih bingung memilih?" ---- */
+.installation-help{background:linear-gradient(135deg,var(--tint-lilac),transparent);border-width:1.5px}
+[data-theme=light] .installation-help{background:linear-gradient(135deg,#ECD4EA,#F6EAF5);border:1.5px solid #DDBFD9}
+.installation-help-icon{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--card);color:var(--pu);flex:none}
+[data-theme=light] .installation-help-icon{color:#693B69;box-shadow:0 6px 16px rgba(81,31,82,.12)}
+.installation-help-link{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;background:linear-gradient(135deg,var(--pu),var(--pu2));color:#fff!important;font-weight:700;transition:transform .25s,box-shadow .25s}
+[data-theme=light] .installation-help-link{background:linear-gradient(135deg,#693B69,#8A5D8A)}
+.installation-help-link span{transition:transform .25s}
+.installation-help-link:hover{transform:translateY(-2px);box-shadow:0 0 0 3px color-mix(in srgb,var(--pu) 25%,transparent),0 10px 26px color-mix(in srgb,var(--pu) 42%,transparent)}
+.installation-help-link:hover span{transform:translateX(4px)}
+
+/* ---- 10. Tutorial dengan gambar ---- */
+.tutorial-card{position:relative;overflow:hidden;border-width:1.5px;box-shadow:0 10px 26px rgba(0,0,0,.14)}
+[data-theme=light] .tutorial-card{box-shadow:0 10px 26px rgba(81,31,82,.09)}
+.tutorial-card::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;z-index:3;background:linear-gradient(90deg,var(--pu),var(--pu2),var(--pu))}
+.tutorial-card:hover{transform:translateY(-6px)}
+.tutorial-thumbnail{position:relative;overflow:hidden;background:var(--bg2)}
+.tutorial-thumb-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.tutorial-thumbnail::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(81,31,82,.18),rgba(81,31,82,.70))}
+.tutorial-play-icon{position:relative;z-index:2;background:rgba(255,255,255,.94)!important;color:#511F52!important;border:0!important;box-shadow:0 0 0 8px rgba(255,255,255,.22),0 8px 24px rgba(0,0,0,.35);transition:transform .3s,box-shadow .3s}
+.tutorial-card:hover .tutorial-thumb-img{transform:scale(1.1)}
+.tutorial-card:hover .tutorial-play-icon{transform:scale(1.15);box-shadow:0 0 0 13px rgba(255,255,255,.26),0 10px 30px rgba(0,0,0,.4)}
+.tutorial-category{background:var(--tint-lilac);border-color:transparent;font-size:10.5px}
+[data-theme=light] .tutorial-category{background:#ECD4EA;color:#511F52}
+.tutorial-watch-link{background:var(--tint-lilac);border-color:transparent;font-weight:700;transition:background .25s,color .25s,transform .25s}
+[data-theme=light] .tutorial-watch-link{background:#F6EAF5;color:#511F52}
+.tutorial-card:hover .tutorial-watch-link{background:var(--pu);color:#fff}
+
+@media(prefers-reduced-motion:reduce){
+  .feature-card,.paired-card,.review-card,.product-card,.installation-card,.tutorial-card,.back-btn{transition:none}
+  .paired-card.sel,.paired-check{animation:none}
+}
