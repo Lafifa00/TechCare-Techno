@@ -13,7 +13,7 @@ export default function Chatbot() {
       <div className="log">{log.map((m, i) => <div key={i} className={"m " + m.w}>{m.t}{m.href && <><br /><Link href={m.href} onClick={() => setOpen(false)}>Buka halaman →</Link></>}</div>)}</div>
       <div className="qr">{Object.keys(A).map((k) => <button key={k} className="chip" onClick={() => ask(k)}>{k}</button>)}</div>
     </div>
-    <a className="wafab" href={waLink()} target="_blank" rel="noopener">CS WA</a>
+    <a className="wafab" href={waLink()} target="_blank" rel="noopener">Hubungi Kami</a>
     <button className="help" onClick={() => setOpen(!open)} aria-label="Bantuan">?</button>
   </div>);
 }

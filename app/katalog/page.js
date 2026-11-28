@@ -3,5 +3,19 @@ import { getProducts } from "@/lib/products";
 export const metadata = { title: "Produk – Tech Care" };
 export const revalidate = 60;
 export default async function Katalog() {
-  return (<div className="wrap"><h1 className="h2">Katalog & Stok</h1><p className="mut">Stok diperbarui dari spreadsheet kami. Klik produk untuk detail, lalu pesan via WhatsApp (bisa sekalian jasa pasang).</p><Catalog products={await getProducts()} /></div>);
+  const products = await getProducts();
+  const ready = products.filter((p) => p.stok > 0).length;
+  return (<>
+    <section className="wrap catalog-hero">
+      <span className="catalog-eyebrow">TECHCARE CATALOG</span>
+      <h1>Perangkat streaming &amp; gaming, siap kirim dan siap pasang.</h1>
+      <p>Pilih perangkat yang kamu butuhkan. Stok diperbarui langsung, dan kamu bisa memesan sekaligus jasa pemasangan lewat WhatsApp.</p>
+      <div className="catalog-stats">
+        <div><strong>{products.length}</strong><span>Produk</span></div>
+        <div><strong>{ready}</strong><span>Stok tersedia</span></div>
+        <div><strong>100%</strong><span>Original &amp; bergaransi</span></div>
+      </div>
+    </section>
+    <section className="wrap catalog-body"><Catalog products={products} /></section>
+  </>);
 }

@@ -268,6 +268,5 @@ export default async function Home() {
     ))}
   </div>
 </section>
-
-    <section className="wrap"><div className="card cta2"><h2>Belum tahu mulai dari mana?</h2><p className="mut">Kirim budget dan perangkat yang sudah kamu punya. Kami balas dengan daftar yang jelas.</p><a className="btn wa" href={waLink()} target="_blank" rel="noopener">Chat CS via WhatsApp</a></div></section></>);
+</>);
 }

@@ -276,7 +276,7 @@ Catatan: ${f.catatan || "-"}`
 </span>
               <span>
                 <small>WhatsApp</small>
-                <strong>Hubungi Customer Service</strong>
+                <strong>Hubungi Tim Kami</strong>
               </span>
               <span className="contact-arrow">↗</span>
             </a>

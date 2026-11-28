@@ -1,8 +1,10 @@
 import "./globals.css";
+import "./theme.css";
 import Link from "next/link";
 import Nav from "@/components/Nav";
 import ThemeToggle from "@/components/ThemeToggle";
 import Chatbot from "@/components/Chatbot";
+import Footer from "@/components/Footer";
 export const metadata = { title: "Tech Care – Streaming Gear & Setup Solution", description: "Perangkat streaming dan gaming, konsultasi, serta layanan dan tutorial pemasangan." };
 export const viewport = { width: "device-width", initialScale: 1, viewportFit: "cover" };
 export default function RootLayout({ children }) {
@@ -13,6 +15,6 @@ export default function RootLayout({ children }) {
       <Link href="/" className="brand"><img src="/logo.png" alt="" /><span><b>TECH CARE</b><small>STREAMING GEAR & SETUP SOLUTION</small></span></Link>
       <Nav /><ThemeToggle /></div></header>
       <main>{children}</main>
-      <footer><div className="wrap">© 2026 Tech Care. Streaming gear, konsultasi, dan solusi pemasangan.</div></footer>
+      <Footer />
       <Nav bottom /><Chatbot /></body></html>);
 }
