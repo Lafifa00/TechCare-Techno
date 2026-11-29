@@ -18,7 +18,7 @@ export default function Footer() {
         </div>
         <div>
           <h4>Menu</h4>
-          <Link href="/">Home</Link><Link href="/katalog">Produk</Link><Link href="/inspirasi">Inspirasi</Link><Link href="/mitra">Program Mitra</Link>
+          <Link href="/">Beranda</Link><Link href="/katalog">Produk</Link><Link href="/inspirasi">Inspirasi</Link><Link href="/mitra">Program Mitra</Link>
         </div>
         <div>
           <h4>Layanan</h4>
@@ -31,6 +31,13 @@ export default function Footer() {
           <p><span>Email</span><a href={`mailto:${EMAIL}`}>{EMAIL}</a></p>
           <p><span>Jam layanan</span>{JAM}</p>
           <a className="footer-map" href={MAPS_URL} target="_blank" rel="noopener">Lihat lokasi di Maps ↗</a>
+        </div>
+      </div>
+      <div className="wrap footer-location">
+        <div className="footer-map">
+          <iframe title="Lokasi toko Tech Care di Semarang" src={`https://www.google.com/maps?q=${encodeURIComponent(ALAMAT)}&z=16&output=embed`} loading="lazy" referrerPolicy="no-referrer-when-downgrade" allowFullScreen />
+          <span className="footer-map-chip">Lokasi Tech Care · Semarang</span>
+          <a className="footer-map-btn" href={MAPS_URL} target="_blank" rel="noopener">Buka di Google Maps</a>
         </div>
       </div>
       <div className="wrap footer-bottom">© 2026 Tech Care. Streaming gear, konsultasi, dan solusi pemasangan.</div>

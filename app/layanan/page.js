@@ -247,7 +247,7 @@ export default function Layanan() {
             rel="noopener noreferrer"
             className="tutorial-all-link"
           >
-            Jelajahi YouTube ↗
+            Jelajahi YouTube <span aria-hidden="true">→</span>
           </a>
         </div>
 

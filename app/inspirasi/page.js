@@ -8,6 +8,11 @@ const FAQ = [
   ["Berapa lama pengiriman dan apakah ada garansi?", "Disesuaikan dengan lokasi dan stok. Garansi mengikuti ketentuan resmi masing-masing produk."],
 ];
 const ROWS = [["Tipe kapsul", "Dynamic (kebal bising ruangan)", "Condenser (sangat detail)"], ["Polar pattern", "Cardioid", "Cardioid"], ["Konektivitas", "XLR (butuh audio interface)", "USB-C (plug and play)"], ["Harga", rupiah(6890000), rupiah(2450000)]];
+const IMGS = [
+  ["/image/PC%20Streaming%20Ryzen%205.jpg", "/image/Keyboard%20Mekanik.jpg", "/image/shure-sm7b.jpg"],
+  ["/image/headset-71.jpg", "/image/capture-card-4k.jpg", "/image/webcam-1080p.webp"],
+  ["/image/elgato-wave-3.jpg", "/image/key-light-led.jpg", "/image/webcam-1080p.webp"],
+];
 export default function Inspirasi() {
   return (<div className="inspirasi-page">
     <section className="wrap insp-hero">
@@ -18,12 +23,17 @@ export default function Inspirasi() {
     <section className="wrap insp-section">
       <div className="insp-grid">{SETUPS.map((s, i) => (
         <article key={s.t} className={"insp-card tone-" + (i % 3)}>
-          <div className="insp-visual"><span>{s.ikon}</span><em>{s.tag}</em></div>
+          <div className="insp-visual insp-collage">
+            <img className="c-main" src={IMGS[i % 3][0]} alt="" loading="lazy" />
+            <img className="c-a" src={IMGS[i % 3][1]} alt="" loading="lazy" />
+            <img className="c-b" src={IMGS[i % 3][2]} alt="" loading="lazy" />
+            <em>{s.tag}</em>
+          </div>
           <div className="insp-body">
             <p className="insp-by">Kreator: {s.by}</p>
             <h3>{s.t}</h3><p className="insp-sub">{s.s}</p>
             <strong className="insp-label">PERANGKAT UTAMA TERPASANG</strong>
-            <ul className="chk">{s.items.map((x) => <li key={x}>{x}</li>)}</ul>
+            <ul className="insp-items">{s.items.map((x) => <li key={x}>{x}</li>)}</ul>
             <div className="insp-foot"><span><small>ESTIMASI TOTAL BIAYA</small><b>{rupiah(s.total)}</b></span><Link className="btn sm" href="/katalog">Lihat Produk →</Link></div>
           </div>
         </article>))}

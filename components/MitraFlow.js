@@ -58,7 +58,7 @@ export default function MitraFlow() {
         <div className="flow-actions">
           <button type="button" className="flow-btn ghost" onClick={() => setI(Math.max(0, i - 1))} disabled={i === 0}>← Sebelumnya</button>
           {i < n - 1 ? <button type="button" className="flow-btn" onClick={() => setI(i + 1)}>Lanjut →</button>
-            : <a className="flow-btn" href="#daftar-mitra">Daftar sekarang ↓</a>}
+            : <a className="flow-btn" href="#daftar-mitra" onClick={() => window.dispatchEvent(new CustomEvent("mitra-skema", { detail: key }))}>Daftar {path.label} ↓</a>}
         </div>
       </div>
     </div>
