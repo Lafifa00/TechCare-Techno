@@ -6,22 +6,9 @@ export const metadata = {
 };
 
 const MAPS_URL =
-  "https://www.google.com/maps/search/?api=1&query=TechCare";
+  "https://www.google.com/maps/search/?api=1&query=Tech+Care+Semarang";
 
 
-const THUMBS = [
-  [/mic xlr/i, "/image/shure-sm7b.jpg"],
-  [/interface ke obs/i, "/image/elgato-wave-3.jpg"],
-  [/capture card/i, "/image/capture-card-4k.jpg"],
-  [/webcam/i, "/image/webcam-1080p.webp"],
-  [/lighting/i, "/image/key-light-led.jpg"],
-  [/green screen/i, "/image/webcam-1080p.webp"],
-  [/filter audio/i, "/image/headset-71.jpg"],
-  [/scene|overlay/i, "/image/PC%20Streaming%20Ryzen%205.jpg"],
-  [/dua kamera/i, "/image/webcam-1080p.webp"],
-  [/obs studio/i, "/image/PC%20Streaming%20Ryzen%205.jpg"],
-];
-const thumbFor = (t) => (THUMBS.find(([r]) => r.test(t)) || [null, "/image/shure-sm7b.jpg"])[1];
 
 const tutorials = [
   {
@@ -281,7 +268,6 @@ export default function Layanan() {
                 className="tutorial-thumbnail"
                 aria-label={`Cari video ${item.title} di YouTube`}
               >
-                <img className="tutorial-thumb-img" src={thumbFor(item.title)} alt="" loading="lazy" />
                 <span className="tutorial-play-icon">
                   ▶
                 </span>

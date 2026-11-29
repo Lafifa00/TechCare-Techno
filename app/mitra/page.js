@@ -1,6 +1,7 @@
 "use client";
 import { useState } from "react";
 import { waLink } from "@/lib/config";
+import MitraFlow from "@/components/MitraFlow";
 const STEPS = [["01", "Isi form", "Ceritakan barang yang ingin kamu jual: jenis, merek, kondisi, dan harga yang diharapkan."], ["02", "Verifikasi & cek barang", "Tim kami menghubungi lewat WhatsApp, lalu mengecek foto atau kondisi barang."], ["03", "Tayang atau dibeli", "Barang kami pajang di katalog (titip jual) atau langsung kami beli (jual putus)."], ["04", "Terima pembayaran", "Setelah terjual atau disepakati, pembayaran kamu terima sesuai kesepakatan."]];
 const SKEMA = [["Titip Jual", "Barang kamu tayang di katalog Tech Care. Kami bantu promosi dan melayani calon pembeli. Biaya dan pembagian hasil disepakati sebelum barang tayang."], ["Jual Putus", "Barang dicek langsung oleh tim kami, lalu dibeli sesuai harga yang disepakati. Cocok kalau kamu butuh dana cepat."]];
 const SYARAT = ["Barang asli (original) dan berfungsi normal", "Foto jelas dari beberapa sisi, termasuk kelengkapan kotak dan aksesori", "Menyertakan bukti pembelian atau garansi jika ada", "Bersedia dicek oleh tim sebelum tayang atau dibeli"];
@@ -14,7 +15,7 @@ export default function Mitra() {
   return (<div className="mitra-page">
     <section className="wrap mitra-hero">
       <span className="mitra-eyebrow">PROGRAM MITRA</span>
-      <h1>Punya perangkat streaming atau gaming untuk dijual? Jadi mitra Tech Care.</h1>
+      <h1><span>Punya perangkat streaming atau gaming untuk dijual?</span> <span>Jadi mitra Tech Care.</span></h1>
       <p>Pelanggan dan pegiat komunitas bisa menjual barangnya lewat Tech Care. Kami bantu verifikasi, promosi, dan pertemukan dengan pembeli yang tepat.</p>
       <div className="cta"><a className="btn" href="#daftar-mitra">Daftar jadi mitra</a><a className="btn ghost" href="#skema-mitra">Lihat skema</a></div>
     </section>
@@ -24,7 +25,7 @@ export default function Mitra() {
     </section>
     <section className="mitra-band"><div className="wrap">
       <h2>Alurnya sederhana</h2>
-      <div className="mitra-steps">{STEPS.map(([n, t, d]) => <div key={n} className="mitra-step"><b>{n}</b><h3>{t}</h3><p>{d}</p></div>)}</div>
+      <MitraFlow />
     </div></section>
     <section className="wrap mitra-section mitra-layout" id="daftar-mitra">
       <div>

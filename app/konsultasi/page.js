@@ -176,31 +176,29 @@ Catatan: ${f.catatan || "-"}`
             </p>
 
             <div className="consultation-benefits">
-
               <div className="consultation-benefit">
-              <div>
-                <h3>Konsultasi Gratis</h3>
-                <p>Diskusikan kebutuhan setup tanpa biaya konsultasi.</p>
+                <span className="benefit-icon">✦</span>
+                <div>
+                  <h3>Konsultasi Gratis</h3>
+                  <p>Diskusikan kebutuhan setup tanpa biaya konsultasi.</p>
+                </div>
               </div>
-            </div>
-
               <div className="consultation-benefit">
-              <div>
-                <h3>Sesuai Budget</h3>
-                <p>Rekomendasi perangkat berdasarkan anggaranmu.</p>
+                <span className="benefit-icon">◎</span>
+                <div>
+                  <h3>Sesuai Budget</h3>
+                  <p>Rekomendasi perangkat berdasarkan anggaranmu.</p>
+                </div>
               </div>
-            </div>
-
               <div className="consultation-benefit">
-              <div>
-                <h3>Setup Support</h3>
-                <p>Bantuan untuk mewujudkan setup yang kamu inginkan.</p>
+                <span className="benefit-icon">✓</span>
+                <div>
+                  <h3>Setup Support</h3>
+                  <p>Bantuan untuk mewujudkan setup yang kamu inginkan.</p>
+                </div>
               </div>
-            </div>
-
             </div>
           </div>
-
           <div className="consultation-contact-card">
             
 

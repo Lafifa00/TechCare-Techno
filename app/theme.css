@@ -424,3 +424,123 @@ body{overflow-x:clip}
   .feature-card,.paired-card,.review-card,.product-card,.installation-card,.tutorial-card,.back-btn{transition:none}
   .paired-card.sel,.paired-check{animation:none}
 }
+
+/* =====================================================================
+   REVISI TAHAP 4
+   ===================================================================== */
+
+/* ---- 1. Our Achievement (dirapikan total, tanpa hijau/emas/teal) ---- */
+.stats-dashboard{--d-soft:#D6CBF3;--d-acc:#C4B5FD;--d-acc2:#8B5CF6;padding:36px;border-radius:30px}
+[data-theme=light] .stats-dashboard{--d-soft:#ECD4EA;--d-acc:#ECD4EA;--d-acc2:#A987A8}
+.stats-dashboard::before,.stats-dashboard::after{content:"";position:absolute;border-radius:50%;pointer-events:none}
+.stats-dashboard::before{width:340px;height:340px;right:-130px;top:-150px;background:radial-gradient(circle,rgba(236,212,234,.26),transparent 70%)}
+.stats-dashboard::after{width:300px;height:300px;left:-120px;bottom:-140px;background:radial-gradient(circle,rgba(169,135,168,.30),transparent 70%)}
+.stats-dashboard>*{position:relative;z-index:1}
+.stats-dashboard-header{align-items:flex-start}
+.stats-dashboard-header>div{text-align:left}
+.stats-dashboard .dashboard-label{display:inline-block;padding:5px 13px;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(236,212,234,.32);color:var(--d-soft);font:700 11px Inter,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase}
+.stats-dashboard .stats-dashboard-header h3{margin:16px 0 6px;font-size:clamp(26px,3.3vw,36px);letter-spacing:-.01em;color:#fff}
+.stats-dashboard .stats-dashboard-header p{margin:0;font-size:15px;color:var(--d-soft)}
+.stats-dashboard .stats-live{padding:8px 15px;border-radius:999px;background:rgba(255,255,255,.10);border:1px solid rgba(236,212,234,.30);color:var(--d-soft);font-weight:700;letter-spacing:.14em}
+.stats-dashboard .stats-live i{background:var(--d-acc);box-shadow:0 0 12px var(--d-acc)}
+.stats-dashboard .main-percentage{margin-top:30px;padding:28px 34px;background:linear-gradient(120deg,rgba(255,255,255,.15),rgba(255,255,255,.05));border:1px solid rgba(236,212,234,.32)}
+.stats-dashboard .main-percentage .dashboard-label{margin-bottom:6px}
+.stats-dashboard .main-percentage h2{color:#fff;margin-top:8px}
+.stats-dashboard .main-percentage h2 span{color:var(--d-acc)}
+.stats-dashboard .main-percentage p{color:var(--d-soft);font-size:14.5px}
+.stats-dashboard .consultation-ring{width:116px;height:116px;background:conic-gradient(var(--d-acc) 0 100%);box-shadow:0 0 0 9px rgba(255,255,255,.08),0 0 44px rgba(236,212,234,.28)}
+.stats-dashboard .consultation-ring::before{background:#3B1A47}
+[data-theme=light] .stats-dashboard .consultation-ring::before{background:#511F52}
+.stats-dashboard .consultation-ring strong{color:#fff;font-size:19px}
+.stats-dashboard .analytics-grid{margin-top:22px;gap:18px}
+.stats-dashboard .analytics-card{padding:24px;background:linear-gradient(160deg,rgba(255,255,255,.15),rgba(255,255,255,.05));border:1px solid rgba(236,212,234,.30)}
+.stats-dashboard .analytics-card:hover{border-color:var(--d-acc);box-shadow:0 16px 36px rgba(0,0,0,.25)}
+.stats-dashboard .analytics-card-top{color:var(--d-soft)}
+.stats-dashboard .analytics-value{font-size:42px;color:#fff}
+.stats-dashboard .analytics-value span{color:var(--d-acc)}
+.stats-dashboard .analytics-card>p{color:var(--d-soft)}
+.stats-dashboard .analytics-card>small{color:var(--d-soft);opacity:.85}
+.stats-dashboard .mini-chart span{background:linear-gradient(180deg,var(--d-acc),var(--d-acc2))}
+.stats-dashboard .rating-stars{color:var(--d-acc);text-shadow:0 0 14px rgba(236,212,234,.55)}
+.stats-dashboard .rating-track{background:rgba(255,255,255,.14)}
+.stats-dashboard .rating-track span{background:linear-gradient(90deg,var(--d-acc2),var(--d-acc))}
+.stats-dashboard .support-line{background:rgba(255,255,255,.14)}
+.stats-dashboard .support-line span{background:linear-gradient(90deg,var(--d-acc2),var(--d-acc))}
+.stats-dashboard .support-points i{background:var(--d-acc);box-shadow:0 0 10px var(--d-acc)}
+.stats-dashboard .stats-dashboard-footer{color:var(--d-soft);border-color:rgba(236,212,234,.25)}
+.stats-dashboard .stats-dashboard-footer span{color:var(--d-acc)}
+@media(max-width:700px){.stats-dashboard{padding:22px}.stats-dashboard .main-percentage{padding:20px}.stats-dashboard .consultation-ring{width:84px;height:84px}.stats-dashboard .analytics-value{font-size:36px}}
+
+/* ---- 2. Konsultasi: kartu "Why TechCare?" ---- */
+.consultation-info-card{padding:34px;border-radius:28px;background:linear-gradient(150deg,#511F52 0%,#693B69 70%,#7A4C7A 100%);border:0;box-shadow:0 22px 50px rgba(81,31,82,.28);position:relative;overflow:hidden}
+.consultation-info-card::before{content:"";position:absolute;width:260px;height:260px;right:-90px;top:-100px;border-radius:50%;background:radial-gradient(circle,rgba(236,212,234,.30),transparent 70%);pointer-events:none}
+.consultation-info-card>*{position:relative}
+.consultation-info-card .consultation-eyebrow{display:inline-block;padding:5px 13px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(236,212,234,.35);color:#ECD4EA;font:700 11px Inter,system-ui,sans-serif;letter-spacing:.16em}
+.consultation-info-card h2,[data-theme=light] .consultation-info-card h2{color:#fff;margin:16px 0 12px;font-size:clamp(26px,3vw,34px)}
+.consultation-info-card h2 span,[data-theme=light] .consultation-info-card h2 span{color:#ECD4EA}
+.consultation-info-card .consultation-info-desc,[data-theme=light] .consultation-info-card .consultation-info-desc{color:#F1E3EF;font-size:15.5px;line-height:1.75;margin:0 0 24px}
+.consultation-benefits{display:grid;gap:14px}
+.consultation-info-card .consultation-benefit,[data-theme=light] .consultation-info-card .consultation-benefit{display:flex;align-items:center;gap:16px;padding:18px 20px;border-radius:18px;background:rgba(255,255,255,.12);border:1px solid rgba(236,212,234,.28);box-shadow:none;transition:transform .28s,background .28s,border-color .28s}
+.consultation-info-card .consultation-benefit:hover{transform:translateX(8px);background:rgba(255,255,255,.2);border-color:#ECD4EA}
+.benefit-icon{flex:none;display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:#ECD4EA;color:#511F52;font-size:20px;font-weight:700;transition:transform .3s}
+.consultation-benefit:hover .benefit-icon{transform:rotate(-8deg) scale(1.1)}
+.consultation-info-card .consultation-benefit h3,[data-theme=light] .consultation-info-card .consultation-benefit h3{color:#fff;margin:0 0 3px;font-size:17px}
+.consultation-info-card .consultation-benefit p,[data-theme=light] .consultation-info-card .consultation-benefit p{color:#EBDCE9;margin:0;font-size:14px;line-height:1.55}
+
+/* ---- 3. Tutorial: tanpa foto, latar gradasi + pola titik ---- */
+.tutorial-thumbnail{background:radial-gradient(circle at 25% 20%,rgba(196,181,253,.35),transparent 55%),linear-gradient(135deg,#2B1650,#5B2FA8)}
+[data-theme=light] .tutorial-thumbnail{background:radial-gradient(circle at 25% 20%,rgba(236,212,234,.40),transparent 55%),linear-gradient(135deg,#511F52,#693B69 60%,#8A5D8A)}
+.tutorial-thumbnail::after{background:radial-gradient(rgba(255,255,255,.20) 1.3px,transparent 1.4px) 0 0/18px 18px;opacity:.55}
+.tutorial-thumb-img{display:none}
+
+/* ---- 5-6. Mitra: hero tengah, 2 baris, tombol putih ---- */
+.mitra-hero{text-align:center}
+.mitra-hero h1{max-width:none;margin:0 auto 16px;font-size:clamp(28px,4.2vw,46px)}
+@media(min-width:700px){.mitra-hero h1 span{display:block}}
+.mitra-hero p{margin:0 auto}
+.mitra-hero .cta{justify-content:center}
+.mitra-hero .btn,.mitra-hero .btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line);box-shadow:none;transition:background .25s,color .25s,border-color .25s,transform .25s}
+[data-theme=light] .mitra-hero .btn,[data-theme=light] .mitra-hero .btn.ghost{background:#fff;color:#511F52;border:1.5px solid #A987A8}
+.mitra-hero .btn:hover,.mitra-hero .btn:active,.mitra-hero .btn:focus-visible{background:#511F52;color:#fff;border-color:#511F52;transform:translateY(-2px);box-shadow:0 10px 26px rgba(81,31,82,.32)}
+[data-theme=dark] .mitra-hero .btn:hover{background:var(--pu);border-color:var(--pu)}
+
+/* ---- 7. Alur Mitra interaktif ---- */
+.flow{margin-top:22px}
+.flow-toggle{display:inline-flex;padding:5px;border-radius:999px;background:var(--card);border:1px solid var(--line)}
+.flow-tab{border:0;background:transparent;color:var(--mut);padding:10px 22px;border-radius:999px;font:700 14px Inter,system-ui,sans-serif;cursor:pointer;transition:background .25s,color .25s}
+.flow-tab.on{background:linear-gradient(135deg,var(--pu),var(--pu2));color:#fff}
+.flow-intro{margin:14px 0 8px;color:var(--mut);max-width:60ch}
+.flow-track{position:relative;display:grid;grid-template-columns:repeat(5,1fr);margin:26px 0 10px;padding:0;list-style:none}
+.flow-line{position:absolute;left:10%;right:10%;top:27px;height:5px;border-radius:99px;background:color-mix(in srgb,var(--pu) 22%,transparent);list-style:none}
+.flow-line i{display:block;height:100%;width:var(--p);border-radius:99px;background:linear-gradient(90deg,var(--pu),var(--pu2));transition:width .55s cubic-bezier(.4,.1,.2,1)}
+.flow-track li:not(.flow-line){position:relative;z-index:1;display:flex;justify-content:center}
+.flow-node{display:grid;justify-items:center;gap:10px;background:transparent;border:0;cursor:pointer;color:var(--mut);font:inherit}
+.flow-dot{display:grid;place-items:center;width:56px;height:56px;border-radius:50%;background:var(--card);border:3px solid var(--line);color:var(--ink);font:800 17px 'Space Grotesk',sans-serif;transition:transform .3s,background .3s,border-color .3s,color .3s,box-shadow .3s}
+.flow-label{font-size:13.5px;font-weight:600;text-align:center;max-width:110px;transition:color .3s}
+.flow-node:hover .flow-dot{transform:translateY(-4px);border-color:var(--pu)}
+.flow-node.done .flow-dot{background:var(--tint-lilac);border-color:var(--pu);color:var(--pl)}
+[data-theme=light] .flow-node.done .flow-dot{background:#ECD4EA;color:#511F52;border-color:#693B69}
+.flow-node.active .flow-dot{background:var(--pu);border-color:var(--pu);color:#fff;transform:scale(1.15);animation:flowPulse 2s infinite}
+.flow-node.active .flow-label,.flow-node.done .flow-label{color:var(--ink)}
+@keyframes flowPulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--pu) 50%,transparent)}70%{box-shadow:0 0 0 16px transparent}100%{box-shadow:0 0 0 0 transparent}}
+.flow-panel{display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center;margin-top:26px;padding:28px 32px;border-radius:24px;background:var(--card);border:1.5px solid var(--line);animation:flowIn .45s ease}
+[data-theme=light] .flow-panel{border-color:#DDBFD9;box-shadow:0 14px 34px rgba(81,31,82,.10);border-top:5px solid #693B69}
+@keyframes flowIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.flow-panel-num{font:800 clamp(52px,7vw,84px)/1 'Space Grotesk',sans-serif;background:linear-gradient(135deg,var(--pu),var(--pu2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.flow-step-of{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--pl)}
+[data-theme=light] .flow-step-of{color:#693B69}
+.flow-panel h3{margin:6px 0 8px;font-size:clamp(22px,2.6vw,28px);color:var(--ink)}
+.flow-panel p{margin:0 0 14px;color:var(--mut);max-width:58ch}
+.flow-chips{display:flex;flex-wrap:wrap;gap:8px}
+.flow-chips span{padding:6px 14px;border-radius:999px;background:var(--tint-lilac);color:var(--pl);font-size:13px;font-weight:600}
+[data-theme=light] .flow-chips span{background:#ECD4EA;color:#511F52}
+.flow-actions{display:grid;gap:10px}
+.flow-btn{display:inline-block;padding:12px 22px;border-radius:14px;border:0;background:linear-gradient(135deg,var(--pu),var(--pu2));color:#fff;font:700 14px Inter,system-ui,sans-serif;text-align:center;cursor:pointer;transition:transform .25s,box-shadow .25s}
+.flow-btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px color-mix(in srgb,var(--pu) 40%,transparent)}
+.flow-btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.flow-btn:disabled{opacity:.4;cursor:not-allowed;transform:none;box-shadow:none}
+@media(max-width:800px){
+  .flow-panel{grid-template-columns:1fr;gap:12px;padding:22px}.flow-actions{grid-template-columns:1fr 1fr}
+  .flow-dot{width:44px;height:44px;font-size:15px}.flow-line{top:21px}.flow-label{font-size:11px;max-width:64px}
+}
+@media(prefers-reduced-motion:reduce){.flow-node.active .flow-dot,.flow-panel{animation:none}.flow-line i,.flow-dot{transition:none}}
