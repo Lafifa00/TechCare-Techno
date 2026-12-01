@@ -14,6 +14,7 @@ const tutorials = [
   {
     category: "AUDIO",
     title: "Cara Memasang Mic XLR dan Audio Interface",
+    video: "Oi1O9XaZlZY",
     description:
       "Pelajari cara menghubungkan mikrofon XLR dengan audio interface untuk kebutuhan streaming.",
     search:
@@ -22,6 +23,7 @@ const tutorials = [
   {
     category: "AUDIO",
     title: "Menghubungkan Audio Interface ke OBS",
+    video: "Pt79ReneWLU",
     description:
       "Pelajari cara mengatur input mikrofon agar suara terbaca dengan baik di OBS Studio.",
     search:
@@ -30,6 +32,7 @@ const tutorials = [
   {
     category: "VIDEO",
     title: "Setting Capture Card untuk Konsol",
+    video: "IoRxRaIaFoI",
     description:
       "Panduan menghubungkan PS5, Nintendo Switch, atau konsol lainnya ke PC.",
     search:
@@ -38,6 +41,7 @@ const tutorials = [
   {
     category: "WEBCAM",
     title: "Menghubungkan Webcam ke OBS",
+    video: "VtMTYdkHVL4",
     description:
       "Pelajari cara menambahkan webcam dan mengatur tampilannya di OBS Studio.",
     search:
@@ -46,6 +50,7 @@ const tutorials = [
   {
     category: "LIGHTING",
     title: "Mengatur Lighting untuk Streaming",
+    video: "QtKukRj-Zxs",
     description:
       "Kenali penempatan lampu agar wajah terlihat lebih jelas saat streaming.",
     search:
@@ -54,6 +59,7 @@ const tutorials = [
   {
     category: "OBS STUDIO",
     title: "Belajar OBS Studio untuk Pemula",
+    video: "Wjxvhbbm_78",
     description:
       "Kenali scene, source, audio mixer, dan pengaturan dasar OBS Studio.",
     search:
@@ -62,6 +68,7 @@ const tutorials = [
   {
     category: "VISUAL",
     title: "Menggunakan Green Screen di OBS",
+    video: "RW0bu1u9JLI",
     description:
       "Pelajari cara menggunakan chroma key untuk mengganti latar belakang.",
     search:
@@ -70,6 +77,7 @@ const tutorials = [
   {
     category: "AUDIO",
     title: "Mengatur Filter Audio Mikrofon",
+    video: "ZVQGU_H-ruM",
     description:
       "Kenali noise suppression, noise gate, dan compressor untuk suara lebih bersih.",
     search:
@@ -78,6 +86,7 @@ const tutorials = [
   {
     category: "STREAMING",
     title: "Membuat Scene dan Overlay Streaming",
+    video: "ySAo30BU6Uw",
     description:
       "Susun tampilan game, webcam, teks, dan elemen visual untuk streaming.",
     search:
@@ -86,6 +95,7 @@ const tutorials = [
   {
     category: "MULTICAM",
     title: "Setup Dua Kamera untuk Streaming",
+    video: "DM6EkFas69M",
     description:
       "Pelajari cara menggunakan lebih dari satu kamera dalam OBS Studio.",
     search:
@@ -262,11 +272,11 @@ export default function Layanan() {
               </div>
 
               <a
-                href={`https://www.youtube.com/results?search_query=${encodeURIComponent(item.search)}`}
+                href={`https://www.youtube.com/watch?v=${item.video}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="tutorial-thumbnail"
-                aria-label={`Cari video ${item.title} di YouTube`}
+                aria-label={`Tonton video ${item.title} di YouTube`}
               >
                 <span className="tutorial-play-icon">
                   ▶
@@ -279,13 +289,13 @@ export default function Layanan() {
                 <p>{item.description}</p>
 
                 <a
-                  href={`https://www.youtube.com/results?search_query=${encodeURIComponent(item.search)}`}
+                  href={`https://www.youtube.com/watch?v=${item.video}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="tutorial-watch-link"
                 >
                   Tonton Tutorial
-                  <span>↗</span>
+                  <span>→</span>
                 </a>
               </div>
             </article>
